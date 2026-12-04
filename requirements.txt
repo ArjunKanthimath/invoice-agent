@@ -1,0 +1,7 @@
+streamlit==1.68.0
+pdfplumber==0.11.10
+pypdfium2==5.14.0
+google-genai==3.7.0
+pandas==3.0.5
+altair==6.3.0
+pydantic==2.13.5

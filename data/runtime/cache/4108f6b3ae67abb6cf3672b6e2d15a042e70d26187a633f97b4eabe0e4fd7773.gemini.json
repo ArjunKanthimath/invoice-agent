@@ -1,0 +1,66 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Printwell Graphics",
+  "vendor_gstin": "33ABDFP9035R1ZN",
+  "vendor_address": "17, Ambattur Industrial Estate, Chennai, Tamil Nadu 600058",
+  "vendor_email": "printwellgraphics@yahoo.co.in",
+  "invoice_number": "PW/1203",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "po_reference": "PO-2026-0124",
+  "bill_to_name": "Northpeak Wholesale Pvt. Ltd.",
+  "bill_to_gstin": "27AAHCN5530P1ZY",
+  "original_invoice_reference": null,
+  "payment_terms_text": "Net 30 days",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "Event banner flex 8x4 ft",
+    "item_code": null,
+    "hsn_sac": "4911",
+    "quantity": 6.0,
+    "unit": "Nos",
+    "unit_price": 1800.0,
+    "amount": 10800.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 10800.0,
+  "tax_lines": [
+   {
+    "label": "IGST @ 18%",
+    "amount": 1944.0
+   }
+  ],
+  "tax_total": 1944.0,
+  "round_off": null,
+  "total_amount": 12744.0,
+  "remit_bank_name": "Indian Bank",
+  "remit_account_number": "6712093384",
+  "remit_ifsc_or_swift": "IDIB000A031",
+  "notes_on_invoice": [
+   "Interest @18% p.a. on overdue amounts. Subject to Chennai jurisdiction."
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 5810,
+  "cached": false
+ }
+}

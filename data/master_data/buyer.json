@@ -1,0 +1,13 @@
+{
+  "name": "Northpeak Retail Pvt. Ltd.",
+  "address": "4th Floor, Prestige Atrium, 12 Residency Road, Bengaluru, Karnataka 560025",
+  "state_code": "29",
+  "state": "Karnataka",
+  "gstin": "29AAHCN4821K1Z4",
+  "pan": "AAHCN4821K",
+  "ap_email": "ap@northpeakretail.in",
+  "sites": {
+    "HQ": "Northpeak Retail \u2013 HQ, 12 Residency Road, Bengaluru 560025",
+    "WFD": "Northpeak Retail \u2013 Whitefield Warehouse, Plot 22, EPIP Zone, Whitefield, Bengaluru 560066"
+  }
+}

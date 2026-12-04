@@ -1,0 +1,90 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "ERGOFORM FURNITURE PVT. LTD.",
+  "vendor_gstin": "07AADCE4471N1ZB",
+  "vendor_address": "B-44, Okhla Industrial Area Phase I, New Delhi 110020",
+  "vendor_email": "finance@ergoform.in",
+  "invoice_number": "EF/DL/26-27/0231",
+  "invoice_date": "2026-12-02",
+  "due_date": "2027-01-16",
+  "po_reference": "PO-2026-0117",
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": "Payment due within 45 days",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "Linear workstation, 4-seater",
+    "item_code": "EF-WS-L4",
+    "hsn_sac": "9403",
+    "quantity": 12.0,
+    "unit": null,
+    "unit_price": 68000.0,
+    "amount": 816000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Conference table, 12-seater",
+    "item_code": "EF-CNF-12",
+    "hsn_sac": "9403",
+    "quantity": 2.0,
+    "unit": null,
+    "unit_price": 145000.0,
+    "amount": 290000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Mobile storage pedestal, 3 drawer",
+    "item_code": "EF-PED-3D",
+    "hsn_sac": "9403",
+    "quantity": 48.0,
+    "unit": null,
+    "unit_price": 7800.0,
+    "amount": 374400.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 1480400.0,
+  "tax_lines": [
+   {
+    "label": "IGST @ 18%",
+    "amount": 266472.0
+   }
+  ],
+  "tax_total": 266472.0,
+  "round_off": 0.0,
+  "total_amount": 1746872.0,
+  "remit_bank_name": "State Bank of India",
+  "remit_account_number": "39812045516",
+  "remit_ifsc_or_swift": "SBIN0007921",
+  "notes_on_invoice": [
+   "Payment due within 45 days. Thank you for your business!"
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 3184,
+  "cached": false
+ }
+}

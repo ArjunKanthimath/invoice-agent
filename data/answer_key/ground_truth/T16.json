@@ -1,0 +1,56 @@
+{
+  "test_id": "T16",
+  "file": "T16_Annapurna_AC-0392.pdf",
+  "document_type": "scanned_image_pdf",
+  "vendor_name": "Annapurna Caterers",
+  "vendor_gstin": "29ALJPA2817K1Z1",
+  "vendor_address": "61, 1st Main, Jayanagar 4th Block, Bengaluru, Karnataka 560011",
+  "invoice_number": "AC-0392",
+  "invoice_date": "2026-11-27",
+  "due_date": "2026-12-12",
+  "po_reference_as_printed": "PO-2026-0116",
+  "currency": "INR",
+  "prices_include_tax": true,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Lunch buffet - town hall (per plate)",
+      "sku": "SVC-CAT-LB",
+      "hsn_sac": "996337",
+      "qty": 180.0,
+      "unit_price_excl_tax": 420.0,
+      "unit_price_as_printed": 441.0,
+      "gst_rate_pct": 5.0,
+      "taxable_amount": 75600.0
+    }
+  ],
+  "taxable_total": 75600.0,
+  "tax_breakup": [
+    {
+      "label": "CGST @ 2.5%",
+      "amount": 1890.0
+    },
+    {
+      "label": "SGST @ 2.5%",
+      "amount": 1890.0
+    }
+  ],
+  "tax_total": 3780.0,
+  "round_off": 0.0,
+  "total_amount": 79380.0,
+  "remit_bank": {
+    "bank_name": "Canara Bank",
+    "bank_account": "1438101022917",
+    "ifsc": "CNRB0001438"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "test_id": "T18",
+  "file": "T18_Zenith_ZEC-2026-077.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "Zenith Electricals & Controls",
+  "vendor_gstin": "29AAKFZ1934B1Z2",
+  "vendor_address": "Shed 4, Peenya 2nd Stage, Bengaluru, Karnataka 560058",
+  "invoice_number": "ZEC/2026/077",
+  "invoice_date": "2026-12-02",
+  "due_date": "2026-12-09",
+  "po_reference_as_printed": "PO-2026-0121",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "MCB 32A 4-pole",
+      "sku": "ZEC-MCB-32",
+      "hsn_sac": "8536",
+      "qty": 12.0,
+      "unit_price_excl_tax": 2850.0,
+      "unit_price_as_printed": 2850.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 34200.0
+    },
+    {
+      "description": "Copper cable 4 sq mm (90 m coil)",
+      "sku": "ZEC-CBL-4",
+      "hsn_sac": "8544",
+      "qty": 6.0,
+      "unit_price_excl_tax": 6900.0,
+      "unit_price_as_printed": 6900.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 41400.0
+    }
+  ],
+  "taxable_total": 75600.0,
+  "tax_breakup": [
+    {
+      "label": "CGST @ 9%",
+      "amount": 6804.0
+    },
+    {
+      "label": "SGST @ 9%",
+      "amount": 6804.0
+    }
+  ],
+  "tax_total": 13608.0,
+  "round_off": 0.0,
+  "total_amount": 89208.0,
+  "remit_bank": {
+    "bank_name": "Punjab National Bank",
+    "bank_account": "0618002100049127",
+    "ifsc": "PUNB0061800"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null,
+    null
+  ]
+}

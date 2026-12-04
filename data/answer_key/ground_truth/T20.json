@@ -1,0 +1,52 @@
+{
+  "test_id": "T20",
+  "file": "T20_Printwell_PW-1203.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "Printwell Graphics",
+  "vendor_gstin": "33ABDFP9035R1ZN",
+  "vendor_address": "17, Ambattur Industrial Estate, Chennai, Tamil Nadu 600058",
+  "invoice_number": "PW/1203",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "po_reference_as_printed": "PO-2026-0124",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Event banner flex 8x4 ft",
+      "sku": "PRT-BNR-EV",
+      "hsn_sac": "4911",
+      "qty": 6.0,
+      "unit_price_excl_tax": 1800.0,
+      "unit_price_as_printed": 1800.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 10800.0
+    }
+  ],
+  "taxable_total": 10800.0,
+  "tax_breakup": [
+    {
+      "label": "IGST @ 18%",
+      "amount": 1944.0
+    }
+  ],
+  "tax_total": 1944.0,
+  "round_off": 0.0,
+  "total_amount": 12744.0,
+  "remit_bank": {
+    "bank_name": "Indian Bank",
+    "bank_account": "6712093384",
+    "ifsc": "IDIB000A031"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Wholesale Pvt. Ltd.",
+  "bill_to_gstin": "27AAHCN5530P1ZY",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null
+  ]
+}

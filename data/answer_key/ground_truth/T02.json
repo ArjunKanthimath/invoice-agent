@@ -1,0 +1,78 @@
+{
+  "test_id": "T02",
+  "file": "T02_Kaveri_KIT-2026-1187.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "Kaveri IT Solutions Pvt. Ltd.",
+  "vendor_gstin": "29AAFCK2290Q1ZU",
+  "vendor_address": "No. 9, SP Road, Bengaluru, Karnataka 560002",
+  "invoice_number": "KIT/2026/1187",
+  "invoice_date": "2026-11-25",
+  "due_date": "2027-01-09",
+  "po_reference_as_printed": "PO-2026-0102",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Laptop Dell Latitude 5450 i5/16GB/512GB",
+      "sku": "ITH-LAP-5450",
+      "hsn_sac": "8471",
+      "qty": 8.0,
+      "unit_price_excl_tax": 78500.0,
+      "unit_price_as_printed": 78500.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 628000.0
+    },
+    {
+      "description": "USB-C docking station 11-in-1",
+      "sku": "ITH-DCK-UC",
+      "hsn_sac": "8473",
+      "qty": 8.0,
+      "unit_price_excl_tax": 9800.0,
+      "unit_price_as_printed": 9800.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 78400.0
+    },
+    {
+      "description": "Wireless keyboard & mouse combo",
+      "sku": "ITH-KBM-WL",
+      "hsn_sac": "8471",
+      "qty": 8.0,
+      "unit_price_excl_tax": 2150.0,
+      "unit_price_as_printed": 2150.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 17200.0
+    }
+  ],
+  "taxable_total": 723600.0,
+  "tax_breakup": [
+    {
+      "label": "CGST @ 9%",
+      "amount": 65124.0
+    },
+    {
+      "label": "SGST @ 9%",
+      "amount": 65124.0
+    }
+  ],
+  "tax_total": 130248.0,
+  "round_off": 0.0,
+  "total_amount": 853848.0,
+  "remit_bank": {
+    "bank_name": "HDFC Bank",
+    "bank_account": "50200031198420",
+    "ifsc": "HDFC0000075"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null,
+    null,
+    null
+  ]
+}

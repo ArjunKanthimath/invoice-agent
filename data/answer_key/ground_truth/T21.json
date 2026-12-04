@@ -1,0 +1,52 @@
+{
+  "test_id": "T21",
+  "file": "T21_Ergoform_EF-DL-26-27-0207.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "Ergoform Furniture Pvt. Ltd.",
+  "vendor_gstin": "07AADCE4471N1ZB",
+  "vendor_address": "B-44, Okhla Industrial Area Phase I, New Delhi 110020",
+  "invoice_number": "EF/DL/26-27/0207",
+  "invoice_date": "2026-11-02",
+  "due_date": "2026-12-17",
+  "po_reference_as_printed": "PO-2026-0125",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Steel storage cabinet, 4 shelf",
+      "sku": "EF-CAB-ST",
+      "hsn_sac": "9403",
+      "qty": 4.0,
+      "unit_price_excl_tax": 18500.0,
+      "unit_price_as_printed": 18500.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 74000.0
+    }
+  ],
+  "taxable_total": 74000.0,
+  "tax_breakup": [
+    {
+      "label": "IGST @ 18%",
+      "amount": 13320.0
+    }
+  ],
+  "tax_total": 13320.0,
+  "round_off": 0.0,
+  "total_amount": 87320.0,
+  "remit_bank": {
+    "bank_name": "State Bank of India",
+    "bank_account": "39812045516",
+    "ifsc": "SBIN0007921"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null
+  ]
+}

@@ -1,0 +1,94 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "KAVERI IT SOLUTIONS PVT. LTD.",
+  "vendor_gstin": "29AAFCK2290Q1ZU",
+  "vendor_address": "No. 9, SP Road, Bengaluru, Karnataka 560002",
+  "vendor_email": "accounts@kaveriit.com",
+  "invoice_number": "KIT-2026-1042",
+  "invoice_date": "2026-11-12",
+  "due_date": "2026-12-27",
+  "po_reference": "PO-2026-0104",
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": "Payment due within 45 days",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "Wireless mouse, optical",
+    "item_code": "ITH-MSE-WL",
+    "hsn_sac": "8471",
+    "quantity": 30.0,
+    "unit": null,
+    "unit_price": 650.0,
+    "amount": 19500.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "USB-C hub 7-in-1",
+    "item_code": "ITH-HUB-7",
+    "hsn_sac": "8473",
+    "quantity": 15.0,
+    "unit": null,
+    "unit_price": 2400.0,
+    "amount": 36000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Laptop backpack 15.6 in",
+    "item_code": "ITH-BAG-15",
+    "hsn_sac": "4202",
+    "quantity": 25.0,
+    "unit": null,
+    "unit_price": 1350.0,
+    "amount": 33750.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 89250.0,
+  "tax_lines": [
+   {
+    "label": "CGST @ 9%",
+    "amount": 8032.5
+   },
+   {
+    "label": "SGST @ 9%",
+    "amount": 8032.5
+   }
+  ],
+  "tax_total": 16065.0,
+  "round_off": null,
+  "total_amount": 105315.0,
+  "remit_bank_name": "HDFC Bank",
+  "remit_account_number": "50200031198420",
+  "remit_ifsc_or_swift": "HDFC0000075",
+  "notes_on_invoice": [
+   "Payment due within 45 days. Thank you for your business!"
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 3652,
+  "cached": false
+ }
+}

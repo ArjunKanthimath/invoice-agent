@@ -1,0 +1,78 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Cloudnine Software Inc.",
+  "vendor_gstin": null,
+  "vendor_address": "548 Market Street, Suite 300, San Francisco, CA 94104, USA",
+  "vendor_email": "billing@cloudnine.io",
+  "invoice_number": "CN-INV-104882",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "po_reference": "PO20260105",
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "currency": "USD",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "Cloudnine Analytics - Team plan, annual (per seat) Service period: Dec 1, 2026 \u2013 Nov 30, 2027",
+    "item_code": null,
+    "hsn_sac": null,
+    "quantity": 15.0,
+    "unit": null,
+    "unit_price": 480.0,
+    "amount": 7200.0,
+    "gst_rate_pct": null,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Premium support add-on, annual Service period: Dec 1, 2026 \u2013 Nov 30, 2027",
+    "item_code": null,
+    "hsn_sac": null,
+    "quantity": 1.0,
+    "unit": null,
+    "unit_price": 1800.0,
+    "amount": 1800.0,
+    "gst_rate_pct": null,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 9000.0,
+  "tax_lines": [
+   {
+    "label": "Tax (0%)",
+    "amount": 0.0
+   }
+  ],
+  "tax_total": 0.0,
+  "round_off": 0.0,
+  "total_amount": 9000.0,
+  "remit_bank_name": "Silicon Valley Bank (First Citizens)",
+  "remit_account_number": "3301845529",
+  "remit_ifsc_or_swift": "SVBKUS6S",
+  "notes_on_invoice": [
+   "Export of services. No US sales tax charged. Recipient in India is liable to pay IGST under reverse charge mechanism."
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 8266,
+  "cached": false
+ }
+}

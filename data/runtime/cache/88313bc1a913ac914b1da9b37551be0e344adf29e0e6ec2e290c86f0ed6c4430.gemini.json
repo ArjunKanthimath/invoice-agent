@@ -1,0 +1,82 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "GreenLeaf Facility Services Pvt. Ltd.",
+  "vendor_gstin": "29AAGCG3108L1ZG",
+  "vendor_address": "221, 5th Main, HSR Layout Sector 6, Bengaluru, Karnataka 560102",
+  "vendor_email": "invoices@greenleaffs.in",
+  "invoice_number": "GLF/26-27/0934",
+  "invoice_date": "2026-11-30",
+  "due_date": "2026-12-15",
+  "po_reference": "PO-2026-0106",
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "Housekeeping services - 6 staff (per month) \u2013 Nov 2026",
+    "item_code": null,
+    "hsn_sac": "998533",
+    "quantity": 1.0,
+    "unit": null,
+    "unit_price": 148000.0,
+    "amount": 148000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Washroom consumables (per month) \u2013 Nov 2026",
+    "item_code": null,
+    "hsn_sac": "998533",
+    "quantity": 1.0,
+    "unit": null,
+    "unit_price": 32000.0,
+    "amount": 32000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 180000.0,
+  "tax_lines": [
+   {
+    "label": "CGST @ 9%",
+    "amount": 16200.0
+   },
+   {
+    "label": "SGST @ 9%",
+    "amount": 16200.0
+   }
+  ],
+  "tax_total": 32400.0,
+  "round_off": null,
+  "total_amount": 212400.0,
+  "remit_bank_name": "Kotak Mahindra Bank",
+  "remit_account_number": "8412557730",
+  "remit_ifsc_or_swift": "KKBK0008044",
+  "notes_on_invoice": [
+   "Whether tax payable under reverse charge: No."
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 4719,
+  "cached": false
+ }
+}

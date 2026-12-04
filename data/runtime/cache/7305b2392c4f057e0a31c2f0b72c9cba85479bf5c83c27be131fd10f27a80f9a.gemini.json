@@ -1,0 +1,82 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "ZENITH ELECTRICALS & CONTROLS",
+  "vendor_gstin": "29AAKFZ1934B1Z2",
+  "vendor_address": "Shed 4, Peenya 2nd Stage, Bengaluru, Karnataka 560058",
+  "vendor_email": "zenithelectricals.blr@gmail.com",
+  "invoice_number": "ZEC/2026/077",
+  "invoice_date": "2026-12-02",
+  "due_date": "2026-12-09",
+  "po_reference": "PO-2026-0121",
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": "Payment due within 7 days",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "MCB 32A 4-pole",
+    "item_code": "ZEC-MCB-32",
+    "hsn_sac": "8536",
+    "quantity": 12.0,
+    "unit": null,
+    "unit_price": 2850.0,
+    "amount": 34200.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Copper cable 4 sq mm (90 m coil)",
+    "item_code": "ZEC-CBL-4",
+    "hsn_sac": "8544",
+    "quantity": 6.0,
+    "unit": null,
+    "unit_price": 6900.0,
+    "amount": 41400.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 75600.0,
+  "tax_lines": [
+   {
+    "label": "CGST @ 9%",
+    "amount": 6804.0
+   },
+   {
+    "label": "SGST @ 9%",
+    "amount": 6804.0
+   }
+  ],
+  "tax_total": 13608.0,
+  "round_off": null,
+  "total_amount": 89208.0,
+  "remit_bank_name": "Punjab National Bank",
+  "remit_account_number": "0618002100049127",
+  "remit_ifsc_or_swift": "PUNB0061800",
+  "notes_on_invoice": [
+   "Payment due within 7 days. Thank you for your business!"
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 11459,
+  "cached": false
+ }
+}

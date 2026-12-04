@@ -1,0 +1,74 @@
+{
+  "test_id": "T17",
+  "file": "T17_Ergoform_EF-DL-26-27-0231.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "Ergoform Furniture Pvt. Ltd.",
+  "vendor_gstin": "07AADCE4471N1ZB",
+  "vendor_address": "B-44, Okhla Industrial Area Phase I, New Delhi 110020",
+  "invoice_number": "EF/DL/26-27/0231",
+  "invoice_date": "2026-12-02",
+  "due_date": "2027-01-16",
+  "po_reference_as_printed": "PO-2026-0117",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Linear workstation, 4-seater",
+      "sku": "EF-WS-L4",
+      "hsn_sac": "9403",
+      "qty": 12.0,
+      "unit_price_excl_tax": 68000.0,
+      "unit_price_as_printed": 68000.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 816000.0
+    },
+    {
+      "description": "Conference table, 12-seater",
+      "sku": "EF-CNF-12",
+      "hsn_sac": "9403",
+      "qty": 2.0,
+      "unit_price_excl_tax": 145000.0,
+      "unit_price_as_printed": 145000.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 290000.0
+    },
+    {
+      "description": "Mobile storage pedestal, 3 drawer",
+      "sku": "EF-PED-3D",
+      "hsn_sac": "9403",
+      "qty": 48.0,
+      "unit_price_excl_tax": 7800.0,
+      "unit_price_as_printed": 7800.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 374400.0
+    }
+  ],
+  "taxable_total": 1480400.0,
+  "tax_breakup": [
+    {
+      "label": "IGST @ 18%",
+      "amount": 266472.0
+    }
+  ],
+  "tax_total": 266472.0,
+  "round_off": 0.0,
+  "total_amount": 1746872.0,
+  "remit_bank": {
+    "bank_name": "State Bank of India",
+    "bank_account": "39812045516",
+    "ifsc": "SBIN0007921"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null,
+    null,
+    null
+  ]
+}

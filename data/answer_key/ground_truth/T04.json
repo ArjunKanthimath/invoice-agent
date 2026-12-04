@@ -1,0 +1,58 @@
+{
+  "test_id": "T04",
+  "file": "T04_Cloudnine_CN-INV-104882.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "Cloudnine Software Inc.",
+  "vendor_gstin": null,
+  "vendor_address": "548 Market Street, Suite 300, San Francisco, CA 94104, USA",
+  "invoice_number": "CN-INV-104882",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "po_reference_as_printed": "PO20260105",
+  "currency": "USD",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Cloudnine Analytics - Team plan, annual (per seat)",
+      "sku": "SAAS-ANL-TEAM",
+      "hsn_sac": "998315",
+      "qty": 15.0,
+      "unit_price_excl_tax": 480.0,
+      "unit_price_as_printed": 480.0,
+      "gst_rate_pct": 0.0,
+      "taxable_amount": 7200.0
+    },
+    {
+      "description": "Premium support add-on, annual",
+      "sku": "SAAS-SUP-PRM",
+      "hsn_sac": "998315",
+      "qty": 1.0,
+      "unit_price_excl_tax": 1800.0,
+      "unit_price_as_printed": 1800.0,
+      "gst_rate_pct": 0.0,
+      "taxable_amount": 1800.0
+    }
+  ],
+  "taxable_total": 9000.0,
+  "tax_breakup": [],
+  "tax_total": 0.0,
+  "round_off": 0.0,
+  "total_amount": 9000.0,
+  "remit_bank": {
+    "bank_name": "Silicon Valley Bank (First Citizens)",
+    "bank_account": "3301845529",
+    "ifsc": "SWIFT: SVBKUS6S"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null,
+    null
+  ]
+}

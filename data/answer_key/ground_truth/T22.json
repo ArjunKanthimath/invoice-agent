@@ -1,0 +1,56 @@
+{
+  "test_id": "T22",
+  "file": "T22_Kaveri_KIT-2026-1211.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "Kaveri IT Solutions Pvt. Ltd.",
+  "vendor_gstin": "29AAFCK2290Q1ZU",
+  "vendor_address": "No. 9, SP Road, Bengaluru, Karnataka 560002",
+  "invoice_number": "KIT/2026/1211",
+  "invoice_date": "2026-12-03",
+  "due_date": "2026-12-10",
+  "po_reference_as_printed": "PO-2026-0119",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Webcam full HD 1080p",
+      "sku": "ITH-WEB-HD",
+      "hsn_sac": "8525",
+      "qty": 10.0,
+      "unit_price_excl_tax": 3200.0,
+      "unit_price_as_printed": 3200.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 32000.0
+    }
+  ],
+  "taxable_total": 32000.0,
+  "tax_breakup": [
+    {
+      "label": "CGST @ 9%",
+      "amount": 2880.0
+    },
+    {
+      "label": "SGST @ 9%",
+      "amount": 2880.0
+    }
+  ],
+  "tax_total": 5760.0,
+  "round_off": 0.0,
+  "total_amount": 37760.0,
+  "remit_bank": {
+    "bank_name": "HDFC Bank",
+    "bank_account": "50200031198420",
+    "ifsc": "HDFC0000075"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": "PAYMENT TERMS: Net 7 days. Kindly release payment by the due date shown above.",
+  "line_po": [
+    null
+  ]
+}

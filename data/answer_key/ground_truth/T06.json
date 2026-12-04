@@ -1,0 +1,52 @@
+{
+  "test_id": "T06",
+  "file": "T06_Printwell_PW-1187.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "Printwell Graphics",
+  "vendor_gstin": "33ABDFP9035R1ZN",
+  "vendor_address": "17, Ambattur Industrial Estate, Chennai, Tamil Nadu 600058",
+  "invoice_number": "PW/1187",
+  "invoice_date": "2026-11-28",
+  "due_date": "2026-12-28",
+  "po_reference_as_printed": "PO-2026-0107",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Product brochure A4 tri-fold 130 GSM",
+      "sku": "PRT-BRO-A4",
+      "hsn_sac": "4911",
+      "qty": 5000.0,
+      "unit_price_excl_tax": 8.4,
+      "unit_price_as_printed": 8.4,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 42000.0
+    }
+  ],
+  "taxable_total": 42000.0,
+  "tax_breakup": [
+    {
+      "label": "IGST @ 18%",
+      "amount": 7560.0
+    }
+  ],
+  "tax_total": 7560.0,
+  "round_off": 0.0,
+  "total_amount": 49560.0,
+  "remit_bank": {
+    "bank_name": "Indian Bank",
+    "bank_account": "6712093384",
+    "ifsc": "IDIB000A031"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null
+  ]
+}

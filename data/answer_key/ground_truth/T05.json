@@ -1,0 +1,67 @@
+{
+  "test_id": "T05",
+  "file": "T05_GreenLeaf_GLF-26-27-0934.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "GreenLeaf Facility Services Pvt. Ltd.",
+  "vendor_gstin": "29AAGCG3108L1ZG",
+  "vendor_address": "221, 5th Main, HSR Layout Sector 6, Bengaluru, Karnataka 560102",
+  "invoice_number": "GLF/26-27/0934",
+  "invoice_date": "2026-11-30",
+  "due_date": "2026-12-15",
+  "po_reference_as_printed": "PO-2026-0106",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Housekeeping services - 6 staff (per month)",
+      "sku": "SVC-HK-M",
+      "hsn_sac": "998533",
+      "qty": 1.0,
+      "unit_price_excl_tax": 148000.0,
+      "unit_price_as_printed": 148000.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 148000.0
+    },
+    {
+      "description": "Washroom consumables (per month)",
+      "sku": "SVC-WC-M",
+      "hsn_sac": "998533",
+      "qty": 1.0,
+      "unit_price_excl_tax": 32000.0,
+      "unit_price_as_printed": 32000.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 32000.0
+    }
+  ],
+  "taxable_total": 180000.0,
+  "tax_breakup": [
+    {
+      "label": "CGST @ 9%",
+      "amount": 16200.0
+    },
+    {
+      "label": "SGST @ 9%",
+      "amount": 16200.0
+    }
+  ],
+  "tax_total": 32400.0,
+  "round_off": 0.0,
+  "total_amount": 212400.0,
+  "remit_bank": {
+    "bank_name": "Kotak Mahindra Bank",
+    "bank_account": "8412557730",
+    "ifsc": "KKBK0008044"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null,
+    null
+  ]
+}

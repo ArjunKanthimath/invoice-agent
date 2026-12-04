@@ -1,0 +1,82 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "KAVERI IT SOLUTIONS PVT. LTD.",
+  "vendor_gstin": "29AAFCK2290Q1ZU",
+  "vendor_address": "No. 9, SP Road, Bengaluru, Karnataka 560002",
+  "vendor_email": "accounts@kaveriit.com",
+  "invoice_number": "KIT/2026/1214",
+  "invoice_date": "2026-12-03",
+  "due_date": "2027-01-17",
+  "po_reference": "PO-2026-0120 / PO-2026-0128",
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": "Payment due within 45 days",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "Bluetooth headset with mic",
+    "item_code": "ITH-HST-BT",
+    "hsn_sac": "8518",
+    "quantity": 15.0,
+    "unit": null,
+    "unit_price": 2800.0,
+    "amount": 42000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": "PO-2026-0120"
+   },
+   {
+    "description": "Conference speakerphone",
+    "item_code": "ITH-SPK-CF",
+    "hsn_sac": "8518",
+    "quantity": 4.0,
+    "unit": null,
+    "unit_price": 9500.0,
+    "amount": 38000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": "PO-2026-0128"
+   }
+  ],
+  "taxable_total": 80000.0,
+  "tax_lines": [
+   {
+    "label": "CGST @ 9%",
+    "amount": 7200.0
+   },
+   {
+    "label": "SGST @ 9%",
+    "amount": 7200.0
+   }
+  ],
+  "tax_total": 14400.0,
+  "round_off": null,
+  "total_amount": 94400.0,
+  "remit_bank_name": "HDFC Bank",
+  "remit_account_number": "50200031198420",
+  "remit_ifsc_or_swift": "HDFC0000075",
+  "notes_on_invoice": [
+   "Payment due within 45 days. Thank you for your business!"
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 2734,
+  "cached": false
+ }
+}

@@ -1,0 +1,11 @@
+invoice_id,vendor_id,invoice_number,invoice_date,po_number,currency,taxable_amount,tax_amount,total_amount,status,line_items,notes
+H01,V001,SOS/2026-27/0311,2026-08-14,PO-2026-0081,INR,40720.0,5169.6,45890.0,PAID,"[{""sku"": ""OFS-PAP-A4"", ""qty"": 150.0, ""unit_price"": 240.0}, {""sku"": ""OFS-PEN-BL"", ""qty"": 40.0, ""unit_price"": 118.0}]",
+H02,V002,KIT/2026/0877,2026-08-21,PO-2026-0084,INR,325000.0,58500.0,383500.0,PAID,"[{""sku"": ""ITH-LAP-5450"", ""qty"": 4.0, ""unit_price"": 79900.0}, {""sku"": ""ITH-BAG-15"", ""qty"": 4.0, ""unit_price"": 1350.0}]",
+H03,V003,SLL-BOM-26-00211,2026-09-30,PO-2026-0087,INR,174000.0,21480.0,195480.0,PAID,"[{""sku"": ""SVC-FTL-32"", ""qty"": 4.0, ""unit_price"": 41000.0}, {""sku"": ""SVC-LDU"", ""qty"": 4.0, ""unit_price"": 2500.0}]",
+H04,V004,2544,2026-09-12,PO-2026-0090,INR,76500.0,13770.0,90270.0,PAID,"[{""sku"": ""PKG-BOX-5P"", ""qty"": 1500.0, ""unit_price"": 41.0}, {""sku"": ""PKG-TAP-48"", ""qty"": 400.0, ""unit_price"": 37.5}]",
+H05,V010,VSS/HYD/1019,2026-10-31,PO-2026-0093,INR,228000.0,41040.0,269040.0,PAID,"[{""sku"": ""SVC-SEC-G"", ""qty"": 8.0, ""unit_price"": 24500.0}, {""sku"": ""SVC-SEC-S"", ""qty"": 1.0, ""unit_price"": 32000.0}]",
+H06,V009,AC-0355,2026-09-19,PO-2026-0095,INR,48000.0,2400.0,50400.0,PAID,"[{""sku"": ""SVC-CAT-LB"", ""qty"": 120.0, ""unit_price"": 400.0}]",
+H07,V006,GLF/26-27/0871,2026-10-31,PO-2026-0106,INR,180000.0,32400.0,212400.0,PAID,"[{""sku"": ""SVC-HK-M"", ""qty"": 1.0, ""unit_price"": 148000.0}, {""sku"": ""SVC-WC-M"", ""qty"": 1.0, ""unit_price"": 32000.0}]",Service period Oct 2026
+H08,V002,KIT/2026/1042,2026-11-12,PO-2026-0104,INR,89250.0,16065.0,105315.0,APPROVED,"[{""sku"": ""ITH-MSE-WL"", ""qty"": 30.0, ""unit_price"": 650.0}, {""sku"": ""ITH-HUB-7"", ""qty"": 15.0, ""unit_price"": 2400.0}, {""sku"": ""ITH-BAG-15"", ""qty"": 25.0, ""unit_price"": 1350.0}]",
+H09,V007,PW/1123,2026-11-08,PO-2026-0107,INR,83400.0,15012.0,98412.0,APPROVED,"[{""sku"": ""PRT-BRO-A4"", ""qty"": 6000.0, ""unit_price"": 8.4}, {""sku"": ""PRT-STD-RU"", ""qty"": 12.0, ""unit_price"": 2750.0}]",
+H10,V003,SLL-BOM-26-00211,2026-10-06,PO-2026-0087,INR,174000.0,21480.0,195480.0,REJECTED,"[{""sku"": ""SVC-FTL-32"", ""qty"": 4.0, ""unit_price"": 41000.0}, {""sku"": ""SVC-LDU"", ""qty"": 4.0, ""unit_price"": 2500.0}]",Duplicate of SLL-BOM-26-00211 (resent by vendor)

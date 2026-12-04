@@ -1,0 +1,48 @@
+{
+ "data": {
+  "document_type": "statement",
+  "invoice_count": 0,
+  "vendor_name": "Swiftline Logistics LLP",
+  "vendor_gstin": "27ADOFS5521H1ZS",
+  "vendor_address": "Unit 14, Bhiwandi Logistics Park, Thane, Maharashtra 421302",
+  "vendor_email": "ar@swiftline.co.in",
+  "invoice_number": null,
+  "invoice_date": null,
+  "due_date": null,
+  "po_reference": null,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": null,
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [],
+  "taxable_total": null,
+  "tax_lines": [],
+  "tax_total": null,
+  "round_off": null,
+  "total_amount": 462340.0,
+  "remit_bank_name": null,
+  "remit_account_number": null,
+  "remit_ifsc_or_swift": null,
+  "notes_on_invoice": [
+   "This is a statement of account for reconciliation only and is not a tax invoice. Kindly arrange payment of overdue invoices."
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 1823,
+  "cached": false
+ }
+}

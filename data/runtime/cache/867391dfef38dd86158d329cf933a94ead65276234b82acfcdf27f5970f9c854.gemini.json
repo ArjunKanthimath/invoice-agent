@@ -1,0 +1,70 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "ANNAPURNA CATERERS",
+  "vendor_gstin": "29ALJPA2817K1Z1",
+  "vendor_address": "61, 1st Main, Jayanagar 4th Block, Bengaluru, Karnataka 560011",
+  "vendor_email": "annapurnacaterers.blr@gmail.com",
+  "invoice_number": "AC-0392",
+  "invoice_date": "2026-11-27",
+  "due_date": null,
+  "po_reference": "PO-2026-0116",
+  "bill_to_name": "M/s. Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "currency": "INR",
+  "prices_include_tax": true,
+  "line_items": [
+   {
+    "description": "Lunch buffet - town hall (per plate)",
+    "item_code": null,
+    "hsn_sac": "996337",
+    "quantity": 180.0,
+    "unit": null,
+    "unit_price": 441.0,
+    "amount": 79380.0,
+    "gst_rate_pct": null,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 75600.0,
+  "tax_lines": [
+   {
+    "label": "CGST @ 2.5%",
+    "amount": 1890.0
+   },
+   {
+    "label": "SGST @ 2.5%",
+    "amount": 1890.0
+   }
+  ],
+  "tax_total": 3780.0,
+  "round_off": null,
+  "total_amount": 79380.0,
+  "remit_bank_name": "Canara Bank",
+  "remit_account_number": "1438101022917",
+  "remit_ifsc_or_swift": "CNRB0001438",
+  "notes_on_invoice": [
+   "E. & O.E. Goods once sold will not be taken back."
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 4911,
+  "cached": false
+ }
+}

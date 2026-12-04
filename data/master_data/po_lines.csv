@@ -1,0 +1,62 @@
+po_number,line_no,sku,description,hsn_sac,unit,qty_ordered,unit_price,gst_rate_pct,line_amount_excl_tax,qty_received,qty_invoiced_to_date
+PO-2026-0081,1,OFS-PAP-A4,A4 copier paper 75 GSM (ream of 500),4802,Ream,150,240.0,12,36000.0,150,150
+PO-2026-0081,2,OFS-PEN-BL,Ball pen blue (box of 10),9608,Box,40,118.0,18,4720.0,40,40
+PO-2026-0084,1,ITH-LAP-5450,Laptop Dell Latitude 5450 i5/16GB/512GB,8471,Nos,4,79900.0,18,319600.0,4,4
+PO-2026-0084,2,ITH-BAG-15,Laptop backpack 15.6 in,4202,Nos,4,1350.0,18,5400.0,4,4
+PO-2026-0087,1,SVC-FTL-32,"FTL 32 ft container, Bengaluru to Mumbai (per trip)",996511,Trip,4,41000.0,12,164000.0,,4
+PO-2026-0087,2,SVC-LDU,Loading & unloading charges (per trip),996719,Trip,4,2500.0,18,10000.0,,4
+PO-2026-0090,1,PKG-BOX-5P,Corrugated box 5-ply 18x12x12 in,4819,Nos,1500,41.0,18,61500.0,1500,1500
+PO-2026-0090,2,PKG-TAP-48,BOPP tape 48 mm x 65 m,3919,Roll,400,37.5,18,15000.0,400,400
+PO-2026-0093,1,SVC-SEC-G,"Security guard, 12-hr shift (per guard per month)",998525,Guard,8,24500.0,18,196000.0,,8
+PO-2026-0093,2,SVC-SEC-S,Security supervisor (per month),998525,Nos,1,32000.0,18,32000.0,,1
+PO-2026-0095,1,SVC-CAT-LB,Lunch buffet - town hall (per plate),996337,Plate,120,400.0,5,48000.0,,120
+PO-2026-0101,1,OFS-PAP-A4,A4 copier paper 75 GSM (ream of 500),4802,Ream,200,245.0,12,49000.0,200,0
+PO-2026-0101,2,OFS-PEN-BL,Ball pen blue (box of 10),9608,Box,50,120.0,18,6000.0,50,0
+PO-2026-0101,3,OFS-STP-HD,Stapler heavy duty 24/6,8305,Nos,20,385.0,18,7700.0,20,0
+PO-2026-0101,4,OFS-MRK-WB,Whiteboard marker set of 4,9608,Set,40,160.0,18,6400.0,40,0
+PO-2026-0102,1,ITH-LAP-5450,Laptop Dell Latitude 5450 i5/16GB/512GB,8471,Nos,8,78500.0,18,628000.0,8,0
+PO-2026-0102,2,ITH-DCK-UC,USB-C docking station 11-in-1,8473,Nos,8,9800.0,18,78400.0,8,0
+PO-2026-0102,3,ITH-KBM-WL,Wireless keyboard & mouse combo,8471,Nos,8,2150.0,18,17200.0,8,0
+PO-2026-0103,1,SVC-FTL-32,"FTL 32 ft container, Bengaluru to Mumbai (per trip)",996511,Trip,6,42000.0,12,252000.0,,0
+PO-2026-0103,2,SVC-LDU,Loading & unloading charges (per trip),996719,Trip,6,2500.0,18,15000.0,,0
+PO-2026-0104,1,ITH-MSE-WL,"Wireless mouse, optical",8471,Nos,30,650.0,18,19500.0,30,30
+PO-2026-0104,2,ITH-HUB-7,USB-C hub 7-in-1,8473,Nos,15,2400.0,18,36000.0,15,15
+PO-2026-0104,3,ITH-BAG-15,Laptop backpack 15.6 in,4202,Nos,25,1350.0,18,33750.0,25,25
+PO-2026-0105,1,SAAS-ANL-TEAM,"Cloudnine Analytics - Team plan, annual (per seat)",998315,Seat,15,480.0,0,7200.0,,0
+PO-2026-0105,2,SAAS-SUP-PRM,"Premium support add-on, annual",998315,Each,1,1800.0,0,1800.0,,0
+PO-2026-0106,1,SVC-HK-M,Housekeeping services - 6 staff (per month),998533,Month,3,148000.0,18,444000.0,,1
+PO-2026-0106,2,SVC-WC-M,Washroom consumables (per month),998533,Month,3,32000.0,18,96000.0,,1
+PO-2026-0107,1,PRT-BRO-A4,Product brochure A4 tri-fold 130 GSM,4911,Nos,10000,8.4,18,84000.0,10000,6000
+PO-2026-0107,2,PRT-STD-RU,Roll-up standee 6x3 ft with print,4911,Nos,12,2750.0,18,33000.0,12,12
+PO-2026-0108,1,EF-CHR-MESH,"Ergonomic mesh chair, high back",9401,Nos,40,11200.0,18,448000.0,40,0
+PO-2026-0108,2,EF-DSK-HA14,Height-adjustable desk 1400 mm,9403,Nos,10,26500.0,18,265000.0,10,0
+PO-2026-0109,1,OFS-PAP-A4,A4 copier paper 75 GSM (ream of 500),4802,Ream,100,245.0,12,24500.0,100,0
+PO-2026-0109,2,OFS-TNR-88A,Toner cartridge HP 88A compatible,8443,Nos,10,3450.0,18,34500.0,10,0
+PO-2026-0110,1,OFS-PAP-A4,A4 copier paper 75 GSM (ream of 500),4802,Ream,100,245.0,12,24500.0,100,0
+PO-2026-0110,2,OFS-TNR-88A,Toner cartridge HP 88A compatible,8443,Nos,10,3450.0,18,34500.0,10,0
+PO-2026-0111,1,SVC-SEC-G,"Security guard, 12-hr shift (per guard per month)",998525,Guard,8,24500.0,18,196000.0,,0
+PO-2026-0111,2,SVC-SEC-S,Security supervisor (per month),998525,Nos,1,32000.0,18,32000.0,,0
+PO-2026-0112,1,PKG-BOX-5P,Corrugated box 5-ply 18x12x12 in,4819,Nos,2000,42.5,18,85000.0,2000,0
+PO-2026-0112,2,PKG-BUB-100,Bubble wrap roll 1 m x 100 m,3920,Roll,40,1150.0,18,46000.0,40,0
+PO-2026-0112,3,PKG-TAP-48,BOPP tape 48 mm x 65 m,3919,Roll,600,38.0,18,22800.0,600,0
+PO-2026-0113,1,ITH-MON-27Q,Monitor 27 in QHD IPS,8528,Nos,20,18900.0,18,378000.0,16,0
+PO-2026-0113,2,ITH-HDM-2,HDMI cable 2 m,8544,Nos,20,350.0,18,7000.0,20,0
+PO-2026-0114,1,OFS-PAP-A3,A3 copier paper 80 GSM (ream of 500),4802,Ream,50,520.0,12,26000.0,50,0
+PO-2026-0114,2,OFS-STK-33,Sticky notes 3x3 in (pack of 12),4820,Pack,60,210.0,18,12600.0,60,0
+PO-2026-0114,3,OFS-ORG-DK,"Desk organiser, 5 compartment",3926,Nos,25,640.0,18,16000.0,25,0
+PO-2026-0115,1,SVC-LCV-14,LCV 14 ft intra-city Bengaluru (per trip),996511,Trip,20,6800.0,12,136000.0,,0
+PO-2026-0116,1,SVC-CAT-LB,Lunch buffet - town hall (per plate),996337,Plate,180,420.0,5,75600.0,,0
+PO-2026-0117,1,EF-WS-L4,"Linear workstation, 4-seater",9403,Set,12,68000.0,18,816000.0,12,0
+PO-2026-0117,2,EF-CNF-12,"Conference table, 12-seater",9403,Nos,2,145000.0,18,290000.0,2,0
+PO-2026-0117,3,EF-PED-3D,"Mobile storage pedestal, 3 drawer",9403,Nos,48,7800.0,18,374400.0,48,0
+PO-2026-0118,1,PRT-VC-100,Visiting cards (box of 100),4911,Box,60,280.0,18,16800.0,60,0
+PO-2026-0118,2,PRT-LH-A4,Letterheads A4 100 GSM (ream),4911,Ream,20,1450.0,18,29000.0,20,0
+PO-2026-0119,1,ITH-WEB-HD,Webcam full HD 1080p,8525,Nos,10,3200.0,18,32000.0,10,0
+PO-2026-0120,1,ITH-HST-BT,Bluetooth headset with mic,8518,Nos,15,2800.0,18,42000.0,15,0
+PO-2026-0122,1,SVC-LCV-14,LCV 14 ft intra-city Bengaluru (per trip),996511,Trip,20,6800.0,12,136000.0,,0
+PO-2026-0123,1,OFS-WBD-43,Magnetic whiteboard 4x3 ft,9610,Nos,10,2400.0,18,24000.0,10,0
+PO-2026-0124,1,PRT-BNR-EV,Event banner flex 8x4 ft,4911,Nos,6,1800.0,18,10800.0,6,0
+PO-2026-0125,1,EF-CAB-ST,"Steel storage cabinet, 4 shelf",9403,Nos,4,18500.0,18,74000.0,4,0
+PO-2026-0126,1,OFS-PEN-BL,Ball pen blue (box of 10),9608,Box,30,120.0,18,3600.0,30,0
+PO-2026-0127,1,OFS-MRK-WB,Whiteboard marker set of 4,9608,Set,20,160.0,18,3200.0,20,0
+PO-2026-0128,1,ITH-SPK-CF,Conference speakerphone,8518,Nos,4,9500.0,18,38000.0,4,0

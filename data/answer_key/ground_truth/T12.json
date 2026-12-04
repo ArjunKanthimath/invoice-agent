@@ -1,0 +1,67 @@
+{
+  "test_id": "T12",
+  "file": "T12_Kaveri_KIT-2026-1203.pdf",
+  "document_type": "scanned_image_pdf",
+  "vendor_name": "Kaveri IT Solutions Pvt. Ltd.",
+  "vendor_gstin": "29AAFCK2290Q1ZU",
+  "vendor_address": "No. 9, SP Road, Bengaluru, Karnataka 560002",
+  "invoice_number": "KIT/2026/1203",
+  "invoice_date": "2026-12-02",
+  "due_date": "2027-01-16",
+  "po_reference_as_printed": "PO-2026-0113",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Monitor 27 in QHD IPS",
+      "sku": "ITH-MON-27Q",
+      "hsn_sac": "8528",
+      "qty": 20.0,
+      "unit_price_excl_tax": 18900.0,
+      "unit_price_as_printed": 18900.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 378000.0
+    },
+    {
+      "description": "HDMI cable 2 m",
+      "sku": "ITH-HDM-2",
+      "hsn_sac": "8544",
+      "qty": 20.0,
+      "unit_price_excl_tax": 350.0,
+      "unit_price_as_printed": 350.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 7000.0
+    }
+  ],
+  "taxable_total": 385000.0,
+  "tax_breakup": [
+    {
+      "label": "CGST @ 9%",
+      "amount": 34650.0
+    },
+    {
+      "label": "SGST @ 9%",
+      "amount": 34650.0
+    }
+  ],
+  "tax_total": 69300.0,
+  "round_off": 0.0,
+  "total_amount": 454300.0,
+  "remit_bank": {
+    "bank_name": "HDFC Bank",
+    "bank_account": "50200031198420",
+    "ifsc": "HDFC0000075"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null,
+    null
+  ]
+}

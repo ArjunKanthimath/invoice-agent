@@ -1,0 +1,90 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "PACKRIGHT PACKAGING INDUSTRIES",
+  "vendor_gstin": "27AARFP6620D1Z4",
+  "vendor_address": "Gat No. 117, Chakan MIDC Phase II, Pune, Maharashtra 410501",
+  "vendor_email": "packright.billing@gmail.com",
+  "invoice_number": "2611",
+  "invoice_date": "2026-11-28",
+  "due_date": null,
+  "po_reference": "2026/0112",
+  "bill_to_name": "M/s. Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "currency": "INR",
+  "prices_include_tax": true,
+  "line_items": [
+   {
+    "description": "Corrugated box 5-ply 18x12x12 in",
+    "item_code": null,
+    "hsn_sac": "4819",
+    "quantity": 2000.0,
+    "unit": null,
+    "unit_price": 50.15,
+    "amount": 100300.0,
+    "gst_rate_pct": null,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Bubble wrap roll 1 m x 100 m",
+    "item_code": null,
+    "hsn_sac": "3920",
+    "quantity": 40.0,
+    "unit": null,
+    "unit_price": 1357.0,
+    "amount": 54280.0,
+    "gst_rate_pct": null,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "BOPP tape 48 mm x 65 m",
+    "item_code": null,
+    "hsn_sac": "3919",
+    "quantity": 600.0,
+    "unit": null,
+    "unit_price": 44.84,
+    "amount": 26904.0,
+    "gst_rate_pct": null,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 153800.0,
+  "tax_lines": [
+   {
+    "label": "IGST @ 18%",
+    "amount": 27684.0
+   }
+  ],
+  "tax_total": 27684.0,
+  "round_off": null,
+  "total_amount": 181484.0,
+  "remit_bank_name": "Bank of Maharashtra",
+  "remit_account_number": "60318842207",
+  "remit_ifsc_or_swift": "MAHB0000921",
+  "notes_on_invoice": [
+   "E. & O.E. Goods once sold will not be taken back."
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 2726,
+  "cached": false
+ }
+}

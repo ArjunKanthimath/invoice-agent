@@ -1,0 +1,75 @@
+{
+  "test_id": "T09",
+  "file": "T09_Sharma_SOS-2026-27-0502.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "Sharma Office Supplies Pvt. Ltd.",
+  "vendor_gstin": "29AAECS7713M1ZT",
+  "vendor_address": "38, 2nd Cross, Lalbagh Road, Bengaluru, Karnataka 560027",
+  "invoice_number": "SOS/2026-27/0502",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "po_reference_as_printed": null,
+  "currency": "INR",
+  "prices_include_tax": false,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "A4 copier paper 75 GSM (ream of 500)",
+      "sku": "OFS-PAP-A4",
+      "hsn_sac": "4802",
+      "qty": 100.0,
+      "unit_price_excl_tax": 245.0,
+      "unit_price_as_printed": 245.0,
+      "gst_rate_pct": 12.0,
+      "taxable_amount": 24500.0
+    },
+    {
+      "description": "Toner cartridge HP 88A compatible",
+      "sku": "OFS-TNR-88A",
+      "hsn_sac": "8443",
+      "qty": 10.0,
+      "unit_price_excl_tax": 3450.0,
+      "unit_price_as_printed": 3450.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 34500.0
+    }
+  ],
+  "taxable_total": 59000.0,
+  "tax_breakup": [
+    {
+      "label": "CGST @ 6%",
+      "amount": 1470.0
+    },
+    {
+      "label": "SGST @ 6%",
+      "amount": 1470.0
+    },
+    {
+      "label": "CGST @ 9%",
+      "amount": 3105.0
+    },
+    {
+      "label": "SGST @ 9%",
+      "amount": 3105.0
+    }
+  ],
+  "tax_total": 9150.0,
+  "round_off": 0.0,
+  "total_amount": 68150.0,
+  "remit_bank": {
+    "bank_name": "ICICI Bank",
+    "bank_account": "002705014471",
+    "ifsc": "ICIC0000027"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null,
+    null
+  ]
+}

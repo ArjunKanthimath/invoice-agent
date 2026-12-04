@@ -1,0 +1,67 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Swiftline Logistics LLP",
+  "vendor_gstin": "27ADOFS5521H1ZS",
+  "vendor_address": "Unit 14, Bhiwandi Logistics Park, Thane, Maharashtra 421302",
+  "vendor_email": "ar@swiftline.co.in",
+  "invoice_number": "SLL-BOM-26-00322",
+  "invoice_date": "2026-11-30",
+  "due_date": "2026-12-30",
+  "po_reference": "PO/2026/0115",
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "LCV 14 ft intra-city Bengaluru (per trip)",
+    "item_code": null,
+    "hsn_sac": "996511",
+    "quantity": 20.0,
+    "unit": null,
+    "unit_price": 7250.0,
+    "amount": 145000.0,
+    "gst_rate_pct": 12.0,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 145000.0,
+  "tax_lines": [
+   {
+    "label": "IGST @ 12%",
+    "amount": 17400.0
+   }
+  ],
+  "tax_total": 17400.0,
+  "round_off": 0.0,
+  "total_amount": 162400.0,
+  "remit_bank_name": "Axis Bank",
+  "remit_account_number": "921020044718356",
+  "remit_ifsc_or_swift": "UTIB0001145",
+  "notes_on_invoice": [
+   "Trip rates revised w.e.f. 01-Nov-2026 on account of diesel price increase.",
+   "Whether tax payable under reverse charge: No."
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 2328,
+  "cached": false
+ }
+}

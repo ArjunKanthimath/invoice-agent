@@ -1,0 +1,74 @@
+{
+  "test_id": "T11",
+  "file": "T11_PackRight_2611.pdf",
+  "document_type": "text_pdf",
+  "vendor_name": "PackRight Packaging Industries",
+  "vendor_gstin": "27AARFP6620D1Z4",
+  "vendor_address": "Gat No. 117, Chakan MIDC Phase II, Pune, Maharashtra 410501",
+  "invoice_number": "2611",
+  "invoice_date": "2026-11-28",
+  "due_date": "2026-12-28",
+  "po_reference_as_printed": "2026/0112",
+  "currency": "INR",
+  "prices_include_tax": true,
+  "bundled_lines": false,
+  "line_items": [
+    {
+      "description": "Corrugated box 5-ply 18x12x12 in",
+      "sku": "PKG-BOX-5P",
+      "hsn_sac": "4819",
+      "qty": 2000.0,
+      "unit_price_excl_tax": 42.5,
+      "unit_price_as_printed": 50.15,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 85000.0
+    },
+    {
+      "description": "Bubble wrap roll 1 m x 100 m",
+      "sku": "PKG-BUB-100",
+      "hsn_sac": "3920",
+      "qty": 40.0,
+      "unit_price_excl_tax": 1150.0,
+      "unit_price_as_printed": 1357.0,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 46000.0
+    },
+    {
+      "description": "BOPP tape 48 mm x 65 m",
+      "sku": "PKG-TAP-48",
+      "hsn_sac": "3919",
+      "qty": 600.0,
+      "unit_price_excl_tax": 38.0,
+      "unit_price_as_printed": 44.84,
+      "gst_rate_pct": 18.0,
+      "taxable_amount": 22800.0
+    }
+  ],
+  "taxable_total": 153800.0,
+  "tax_breakup": [
+    {
+      "label": "IGST @ 18%",
+      "amount": 27684.0
+    }
+  ],
+  "tax_total": 27684.0,
+  "round_off": 0.0,
+  "total_amount": 181484.0,
+  "remit_bank": {
+    "bank_name": "Bank of Maharashtra",
+    "bank_account": "60318842207",
+    "ifsc": "MAHB0000921"
+  },
+  "notes_on_invoice": [],
+  "document_kind": "invoice",
+  "invoice_count": 1,
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": null,
+  "line_po": [
+    null,
+    null,
+    null
+  ]
+}

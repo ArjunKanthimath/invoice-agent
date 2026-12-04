@@ -1,0 +1,102 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Sharma Office Supplies Pvt. Ltd.",
+  "vendor_gstin": "29AAECS7713M1ZT",
+  "vendor_address": "38, 2nd Cross, Lalbagh Road, Bengaluru, Karnataka 560027",
+  "vendor_email": "billing@sharmaoffice.in",
+  "invoice_number": "SOS/2026-27/0471",
+  "invoice_date": "2026-11-26",
+  "due_date": "2026-12-26",
+  "po_reference": "PO-2026-0114",
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": "Net 30 days",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "A3 copier paper 80 GSM (ream of 500)",
+    "item_code": null,
+    "hsn_sac": "4802",
+    "quantity": 50.0,
+    "unit": "Ream",
+    "unit_price": 520.0,
+    "amount": 26000.0,
+    "gst_rate_pct": 12.0,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Sticky notes 3x3 in (pack of 12)",
+    "item_code": null,
+    "hsn_sac": "4820",
+    "quantity": 60.0,
+    "unit": "Pack",
+    "unit_price": 213.0,
+    "amount": 12780.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Desk organiser, 5 compartment",
+    "item_code": null,
+    "hsn_sac": "3926",
+    "quantity": 25.0,
+    "unit": "Nos",
+    "unit_price": 640.0,
+    "amount": 16000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 54780.0,
+  "tax_lines": [
+   {
+    "label": "CGST @ 6%",
+    "amount": 1560.0
+   },
+   {
+    "label": "SGST @ 6%",
+    "amount": 1560.0
+   },
+   {
+    "label": "CGST @ 9%",
+    "amount": 2590.2
+   },
+   {
+    "label": "SGST @ 9%",
+    "amount": 2590.2
+   }
+  ],
+  "tax_total": 8300.4,
+  "round_off": -0.4,
+  "total_amount": 63080.0,
+  "remit_bank_name": "ICICI Bank",
+  "remit_account_number": "002705014471",
+  "remit_ifsc_or_swift": "ICIC0000027",
+  "notes_on_invoice": [
+   "Interest @18% p.a. on overdue amounts. Subject to Bengaluru jurisdiction."
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 2949,
+  "cached": false
+ }
+}

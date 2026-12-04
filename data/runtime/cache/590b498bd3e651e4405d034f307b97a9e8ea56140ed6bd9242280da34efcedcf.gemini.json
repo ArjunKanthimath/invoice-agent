@@ -1,0 +1,79 @@
+{
+ "data": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Vertex Security Services Pvt. Ltd.",
+  "vendor_gstin": "36AAHCV8862E1ZX",
+  "vendor_address": "Plot 9, Road No. 3, Banjara Hills, Hyderabad, Telangana 500034",
+  "vendor_email": "accounts@vertexsecurity.in",
+  "invoice_number": "VSS/HYD/1126",
+  "invoice_date": "2026-11-30",
+  "due_date": "2026-12-30",
+  "po_reference": "PO-2026-0111",
+  "bill_to_name": "Northpeak Retail Pvt. Ltd.",
+  "bill_to_gstin": "29AAHCN4821K1Z4",
+  "original_invoice_reference": null,
+  "payment_terms_text": "Net 30 days",
+  "currency": "INR",
+  "prices_include_tax": false,
+  "line_items": [
+   {
+    "description": "Security guard, 12-hr shift (per guard per month)",
+    "item_code": null,
+    "hsn_sac": "998525",
+    "quantity": 8.0,
+    "unit": "Guard",
+    "unit_price": 24500.0,
+    "amount": 196000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   },
+   {
+    "description": "Security supervisor (per month)",
+    "item_code": null,
+    "hsn_sac": "998525",
+    "quantity": 1.0,
+    "unit": "Nos",
+    "unit_price": 32000.0,
+    "amount": 32000.0,
+    "gst_rate_pct": 18.0,
+    "bundled": false,
+    "po_reference": null
+   }
+  ],
+  "taxable_total": 228000.0,
+  "tax_lines": [
+   {
+    "label": "IGST @ 18%",
+    "amount": 41040.0
+   }
+  ],
+  "tax_total": 41040.0,
+  "round_off": null,
+  "total_amount": 269040.0,
+  "remit_bank_name": "Kotak Mahindra Bank",
+  "remit_account_number": "491205831177",
+  "remit_ifsc_or_swift": "KKBK0000561",
+  "notes_on_invoice": [
+   "IMPORTANT: Our bank account has changed w.e.f. 1 December 2026. Kindly update your records and remit all payments to the account below.",
+   "Interest @18% p.a. on overdue amounts. Subject to Hyderabad jurisdiction."
+  ],
+  "document_quality": "clean",
+  "confidence": {
+   "vendor_name": 1.0,
+   "invoice_number": 1.0,
+   "invoice_date": 1.0,
+   "po_reference": 1.0,
+   "line_items": 1.0,
+   "total_amount": 1.0,
+   "bank_details": 1.0
+  }
+ },
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "latency_ms": 2807,
+  "cached": false
+ }
+}

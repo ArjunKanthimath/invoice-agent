@@ -12,5 +12,6 @@ toolbarMode = "viewer"
 showErrorDetails = true
 
 [server]
+enableStaticServing = true
 headless = true
 maxUploadSize = 20

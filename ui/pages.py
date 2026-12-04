@@ -14,7 +14,7 @@ from core import extract as X
 from core import masterdata, store
 from core.engine import Run
 from core.util import INBOX, MASTER, RUNTIME, inr, money, nice_date, sha256
-from ui.theme import (H, banner, case_header, color, esc, kpi, line_table, mode, pill, status_of, table, timeline)
+from ui.theme import (H, banner, case_header, color, esc, icon, kpi, line_table, mode, pill, status_of, table, timeline)
 
 OVERRIDE = RUNTIME / "rules_override.json"
 SHORT = {
@@ -154,19 +154,20 @@ def page_inbox():
 
     st.write("")
     with st.container(key="glass_inbox"):
-        h = st.columns([1.05, 4, 1.7, 1.5, 1.05])
+        h = st.columns([1.25, 4, 1.6, 1.4, 0.9])
         for col, lab in zip(h, ["Received", "Email", "Status", "Amount", ""]):
-            col.markdown(f'<span class="faint" style="font-size:.8rem">{lab}</span>', unsafe_allow_html=True)
+            col.markdown(f'<span class="colhead">{lab}</span>', unsafe_allow_html=True)
         for r in rows:
             run = latest.get(r["attachment"])
             status, override = status_of(run)
-            c = st.columns([1.05, 4, 1.7, 1.5, 1.05], vertical_alignment="center")
+            c = st.columns([1.25, 4, 1.6, 1.4, 0.9], vertical_alignment="center")
             dt = datetime.fromisoformat(r["received_at"])
-            c[0].markdown(f'<span class="num muted" style="font-size:.85rem">{dt.strftime("%-d %b, %H:%M")}</span>', unsafe_allow_html=True)
-            c[1].markdown(H(f'<div class="isub">{esc(r["subject"])}</div><div class="ifrom">{esc(r["from_email"])} · 📎 {esc(r["attachment"])}</div>'),
+            c[0].markdown(f'<span class="when">{dt.strftime("%-d %b · %H:%M")}</span>', unsafe_allow_html=True)
+            c[1].markdown(H(f'<div class="isub">{esc(r["subject"])}</div><div class="ifrom">{esc(r["from_email"])}<span>·</span>{icon("paperclip", 13)}'
+                            f'<span class="mono">{esc(r["attachment"])}</span></div>'),
                           unsafe_allow_html=True)
             c[2].markdown(pill(status, override), unsafe_allow_html=True)
-            c[3].markdown(f'<span class="num">{esc(money(run["total"], run["currency"])) if run else ""}</span>', unsafe_allow_html=True)
+            c[3].markdown(f'<span class="amt">{esc(money(run["total"], run["currency"])) if run else ""}</span>', unsafe_allow_html=True)
             if run:
                 if c[4].button("Open", key="o" + r["attachment"], width="stretch"):
                     open_case(run["id"])
@@ -180,9 +181,11 @@ def batch(rows):
     for i, r in enumerate(rows):
         bar.progress(i / len(rows), text=f"Processing {r['attachment']} ({i + 1} of {len(rows)})")
         try:
-            process(r["attachment"], (INBOX / r["attachment"]).read_bytes(), r, "inbox")
-            if settings()["provider"] == "gemini" and i < len(rows) - 1:
-                time.sleep(4)   # stay under the free tier's requests-per-minute limit
+            data = (INBOX / r["attachment"]).read_bytes()
+            fresh = settings()["provider"] == "gemini" and not X.cached(sha256(data), "gemini")
+            process(r["attachment"], data, r, "inbox")
+            if fresh and i < len(rows) - 1:
+                time.sleep(4)   # pause only between real AI calls (free-tier rate limit)
         except Exception as e:
             st.error(f"{r['attachment']}: {e}")
     bar.progress(1.0, text="Done")
@@ -223,10 +226,10 @@ def live_run(p):
     head.markdown(case_header({"filename": p["name"]}, live=True), unsafe_allow_html=True)
     left, right = st.columns([1.12, 1], gap="large")
     with left:
-        st.markdown('<div class="section-title">How the agent is deciding</div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="section-title">{icon("sparkle", 17)}How the agent is deciding</div>', unsafe_allow_html=True)
         tl = st.empty()
     with right:
-        st.markdown('<div class="section-title">Invoice</div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="section-title">{icon("file", 17)}Invoice</div>', unsafe_allow_html=True)
         for img in preview_images(sha256(p["data"]), p["data"]):
             st.image(img, width="stretch")
 
@@ -260,10 +263,10 @@ def case_detail(run):
 
     left, right = st.columns([1.12, 1], gap="large")
     with left:
-        st.markdown('<div class="section-title">How the agent decided</div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="section-title">{icon("sparkle", 17)}How the agent decided</div>', unsafe_allow_html=True)
         st.markdown(f'<div class="card">{timeline(p["stages"])}</div>', unsafe_allow_html=True)
     with right:
-        st.markdown('<div class="section-title">Invoice</div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="section-title">{icon("file", 17)}Invoice</div>', unsafe_allow_html=True)
         data = file_bytes(run)
         if data:
             for img in preview_images(run["file_sha"], data):
@@ -347,7 +350,7 @@ def review_panel(run):
     p = run["payload"]
     codes = run["reason_codes"].split("|")
     with st.container(key="glass_review_" + run["id"]):
-        st.markdown('<div class="section-title">Your decision</div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="section-title">{icon("user", 17)}Your decision</div>', unsafe_allow_html=True)
         appr = p.get("approvable_excl_tax")
         hint = ""
         if any(c in ("CUMULATIVE_QTY_EXCEEDS_PO", "QTY_EXCEEDS_RECEIVED") for c in codes) and appr:
@@ -422,10 +425,10 @@ def page_attention():
             c[0].markdown(H(f'''<div style="font-weight:600;font-size:1rem">{esc(r["vendor_name"])} <span class="faint" style="font-weight:400">
               {esc(r["invoice_number"] or "no number")}</span></div><div style="margin:.25rem 0">{tags}</div>
               <div class="muted" style="font-size:.87rem"><b class="ink">{esc(r["headline"])}.</b> {esc(blockers[0]["action"] if blockers else "")}</div>
-              <div class="faint" style="font-size:.8rem;margin-top:.3rem">Assigned to {esc(p.get("assignee") or "AP team")}</div>'''),
+              <div class="kv" style="margin-top:.45rem">{icon("route", 14)}Assigned to <b class="ink" style="font-weight:600">{esc(p.get("assignee") or "AP team")}</b></div>'''),
                           unsafe_allow_html=True)
-            c[1].markdown(f'<div class="num" style="text-align:right;font-weight:600">{esc(money(r["total"], r["currency"]))}</div>'
-                          f'<div class="faint" style="text-align:right;font-size:.78rem">{esc(r["po_number"] or "no PO")}</div>', unsafe_allow_html=True)
+            c[1].markdown(f'<div class="amt" style="text-align:right">{esc(money(r["total"], r["currency"]))}</div>'
+                          f'<div class="faint mono" style="text-align:right;font-size:.74rem;margin-top:.15rem">{esc(r["po_number"] or "no PO")}</div>', unsafe_allow_html=True)
             if c[2].button("Review", key="rv" + r["id"], type="primary", width="stretch"):
                 open_case(r["id"])
     if done:
@@ -435,7 +438,7 @@ def page_attention():
             stt, lab = status_of(r)
             c[0].markdown(f'{pill(stt, lab)} &nbsp; <b>{esc(r["vendor_name"])}</b> <span class="faint">{esc(r["invoice_number"] or "")}</span>'
                           f'<div class="muted" style="font-size:.84rem;margin-top:.2rem">“{esc(r.get("review_note") or "no note")}”</div>', unsafe_allow_html=True)
-            c[1].markdown(f'<div class="num" style="text-align:right">{esc(money(r["total"], r["currency"]))}</div>', unsafe_allow_html=True)
+            c[1].markdown(f'<div class="amt" style="text-align:right">{esc(money(r["total"], r["currency"]))}</div>', unsafe_allow_html=True)
             if c[2].button("Open", key="od" + r["id"], width="stretch"):
                 open_case(r["id"])
 
@@ -458,16 +461,16 @@ def page_dashboard():
     val = df[df.status == "APPROVE"].total_inr.fillna(0).sum()
     med = df.duration_ms.median() / 1000
     k = st.columns(5)
-    k[0].markdown(kpi(f"{n}", "Invoices processed", f"{df.vendor_name.nunique()} vendors"), unsafe_allow_html=True)
-    k[1].markdown(kpi(f"{auto / n:.0%}", "Touchless approvals", f"{auto} of {n} with no human touch"), unsafe_allow_html=True)
-    k[2].markdown(kpi(f"{attn_open}", "Needs Attention", f"{((df.decision == 'HOLD') & df.reviewed).sum()} already reviewed"), unsafe_allow_html=True)
-    k[3].markdown(kpi(f"{rej}", "Rejected", "including reviewer rejections"), unsafe_allow_html=True)
-    k[4].markdown(kpi(inr(val, 0), "Approved for payment", (f"median {med:.1f}s per invoice" if med >= 0.1 else "median under 0.1s per invoice")), unsafe_allow_html=True)
+    k[0].markdown(kpi(f"{n}", "Invoices processed", f"{df.vendor_name.nunique()} vendors", ic="inbox"), unsafe_allow_html=True)
+    k[1].markdown(kpi(f"{auto / n:.0%}", "Touchless approvals", f"{auto} of {n} with no human touch", ic="zap", accent=True, meter=auto / n), unsafe_allow_html=True)
+    k[2].markdown(kpi(f"{attn_open}", "Needs Attention", f"{((df.decision == 'HOLD') & df.reviewed).sum()} already reviewed", ic="flag"), unsafe_allow_html=True)
+    k[3].markdown(kpi(f"{rej}", "Rejected", "incl. reviewer rejections", ic="ban"), unsafe_allow_html=True)
+    k[4].markdown(kpi(inr(val, 0), "Approved for payment", (f"median {med:.1f}s / invoice" if med >= 0.1 else "median <0.1s / invoice"), ic="wallet"), unsafe_allow_html=True)
     st.write("")
 
     c1, c2 = st.columns([1, 1.1], gap="large")
     with c1:
-        st.markdown('<div class="section-title">Why invoices were stopped</div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="section-title">{icon("flag", 17)}Why invoices were stopped</div>', unsafe_allow_html=True)
         counts = {}
         for r in runs:
             for x in r["payload"]["reasons"]:
@@ -477,35 +480,35 @@ def page_dashboard():
             cd = pd.DataFrame(sorted(counts.items(), key=lambda kv: -kv[1]), columns=["Reason", "Invoices"])
             base = alt.Chart(cd).encode(y=alt.Y("Reason:N", sort="-x", title=None, axis=alt.Axis(labelLimit=220, labelFontSize=12, ticks=False, domain=False)),
                                         x=alt.X("Invoices:Q", title=None, axis=None, scale=alt.Scale(domain=[0, max(5, int(cd.Invoices.max()) + 1)])))
-            bars = base.mark_bar(color=color("chart-bar"), cornerRadiusEnd=6, height=16).encode(tooltip=["Reason", "Invoices"])
-            text = base.mark_text(align="left", dx=6, color=color("ink"), fontSize=12).encode(text="Invoices:Q")
+            bars = base.mark_bar(color=color("chart-bar"), cornerRadiusEnd=8, height=14, opacity=.9).encode(tooltip=["Reason", "Invoices"])
+            text = base.mark_text(align="left", dx=7, color=color("ink-2"), fontSize=12, font="Geist Mono").encode(text="Invoices:Q")
             chart = ((bars + text).properties(height=max(120, 30 * len(cd)), background="transparent").configure_view(stroke=None)
-                     .configure(font="Geist, Helvetica, Arial, sans-serif").configure_axis(labelColor=color("ink-2")))
+                     .configure(font="Outfit, Helvetica, Arial, sans-serif").configure_axis(labelColor=color("ink-2"), labelFontSize=12.5, labelPadding=10))
             with st.container(key="glass_chart"):
                 st.altair_chart(chart, width="stretch", theme=None)
         else:
             st.markdown('<div class="muted">Nothing stopped yet.</div>', unsafe_allow_html=True)
     with c2:
-        st.markdown('<div class="section-title">Outcome by vendor</div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="section-title">{icon("user", 17)}Outcome by vendor</div>', unsafe_allow_html=True)
         lab = {"APPROVE": "Approved", "HOLD": "Attention", "REJECT": "Rejected"}
         pv = df.assign(Outcome=df.status.map(lab), vendor_name=df.vendor_name.fillna("(not read)")).pivot_table(index="vendor_name", columns="Outcome", values="id", aggfunc="count", fill_value=0)
         pv = pv.reindex(columns=[c for c in ["Approved", "Attention", "Rejected"] if c in pv.columns])
         st.markdown(table(pv.reset_index().rename(columns={"vendor_name": "Vendor"})), unsafe_allow_html=True)
 
-    st.markdown('<div class="section-title" style="margin-top:1.2rem">All cases</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="section-title" style="margin-top:1.4rem">{icon("file", 17)}All cases</div>', unsafe_allow_html=True)
     with st.container(key="glass_cases"):
         h = st.columns([3.0, 1.75, 1.45, 3.4, 1.1])
         for col, lab in zip(h, ["Vendor and invoice", "Status", "Amount", "Reason", ""]):
-            col.markdown(f'<span class="faint" style="font-size:.8rem">{lab}</span>', unsafe_allow_html=True)
+            col.markdown(f'<span class="colhead">{lab}</span>', unsafe_allow_html=True)
         for r in runs:
             stt, lab = status_of(r)
             c = st.columns([3.0, 1.75, 1.45, 3.4, 1.1], vertical_alignment="center")
             name = r["vendor_name"] or f'({r["filename"]})'
-            c[0].markdown(H(f'<div class="isub">{esc(name)}</div><div class="ifrom">{esc(r["invoice_number"] or "no number")} · '
+            c[0].markdown(H(f'<div class="isub">{esc(name)}</div><div class="ifrom mono">{esc(r["invoice_number"] or "no number")} · '
                             f'{esc(r["po_number"] or "no PO")}</div>'), unsafe_allow_html=True)
             c[1].markdown(pill(stt, lab), unsafe_allow_html=True)
             credit = (r["payload"] or {}).get("document_type") == "credit_note"
-            c[2].markdown(f'<span class="num ink">{"−" if credit else ""}{esc(money(r["total"], r["currency"]))}</span>', unsafe_allow_html=True)
+            c[2].markdown(f'<span class="amt">{"−" if credit else ""}{esc(money(r["total"], r["currency"]))}</span>', unsafe_allow_html=True)
             c[3].markdown(f'<span class="muted" style="font-size:.86rem">{esc(r["headline"])}</span>', unsafe_allow_html=True)
             if c[4].button("Open", key="dc" + r["id"], width="stretch"):
                 open_case(r["id"])

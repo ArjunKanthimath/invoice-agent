@@ -18,10 +18,10 @@ open_attention = sum(1 for r in store.all_runs() if r["decision"] == "HOLD" and 
 pages = {
     "inbox": st.Page(P.page_inbox, title="Inbox", icon=":material/inbox:", default=True),
     "attention": st.Page(P.page_attention, title=f"Needs Attention ({open_attention})" if open_attention else "Needs Attention",
-                         icon=":material/flag:", url_path="needs-attention"),
-    "case": st.Page(P.page_case, title="Cases", icon=":material/description:", url_path="cases"),
-    "dashboard": st.Page(P.page_dashboard, title="Dashboard", icon=":material/monitoring:", url_path="dashboard"),
-    "procedure": st.Page(P.page_procedure, title="Operating Procedure", icon=":material/rule:", url_path="procedure"),
+                         icon=":material/flag_circle:", url_path="needs-attention"),
+    "case": st.Page(P.page_case, title="Cases", icon=":material/receipt_long:", url_path="cases"),
+    "dashboard": st.Page(P.page_dashboard, title="Dashboard", icon=":material/space_dashboard:", url_path="dashboard"),
+    "procedure": st.Page(P.page_procedure, title="Operating Procedure", icon=":material/fact_check:", url_path="procedure"),
     "records": st.Page(P.page_records, title="Records", icon=":material/database:", url_path="records"),
 }
 st.session_state.pages = pages

@@ -114,7 +114,10 @@ html, body, .stApp, .stMarkdown, p, li, label, input, textarea, button, h1, h2, 
     var(--bg) !important;
   background-attachment: fixed !important; color: var(--ink); }
 header[data-testid="stHeader"] { background: transparent !important; }
-[data-testid="stToolbar"], [data-testid="stDecoration"], [data-testid="stHeaderActionElements"], footer { display: none !important; }
+[data-testid="stToolbarActions"], [data-testid="stMainMenu"], [data-testid="stAppDeployButton"], [data-testid="stStatusWidget"] ~ *,
+[data-testid="stDecoration"], [data-testid="stHeaderActionElements"], footer { display: none !important; }
+[data-testid="stExpandSidebarButton"], header [data-testid="stToolbar"] button { color: var(--ink) !important; background: var(--glass-strong) !important;
+  border: 1px solid var(--glass-edge) !important; border-radius: 999px !important; box-shadow: var(--shadow-sm); backdrop-filter: var(--blur); }
 .block-container { padding-top: 2.4rem; padding-bottom: 4rem; max-width: 1320px; }
 ::selection { background: var(--accent-soft); }
 
